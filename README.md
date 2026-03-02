@@ -27,7 +27,7 @@ Me enfoco en backend, arquitectura limpia y desarrollo móvil con Android.
 
 
 <div align="Start">
-<h1>Skills</h1>
+<h2>Skills</h2>
 </div>
 
 <div align="Center">
@@ -39,7 +39,7 @@ Me enfoco en backend, arquitectura limpia y desarrollo móvil con Android.
 </div>
 
 <div align="Start">
-<h1>🔥 Streak Stats 🔥</h1>
+<h2>🔥 Streak Stats 🔥</h2>
 </div>
 <div align="Center">
 <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=ticojch&theme=highcontrast" alt="GitHub Streak" /></a>
